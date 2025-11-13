@@ -1,0 +1,18 @@
+# Credenciales y configuraciones
+credentials/
+*.json
+*.key
+*.pem
+.env
+.env.local
+.env.production
+
+# Docker
+.dockerignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python

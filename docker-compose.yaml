@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  crossgame-backend:
+    build: .
+    image: crossgame-backend:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=production
+    volumes:
+      - .:/app
+    restart: unless-stopped
+
+  # Si necesitas base de datos u otros servicios en el futuro
+  # redis:
+  #   image: redis:alpine
+  #   ports:
+  #     - "6379:6379"
